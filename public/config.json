@@ -1,0 +1,19 @@
+{
+      "app": {
+        "theme": "light"
+      },
+      "api": {
+        "baseUrl": "https://aka.litsam.ru",
+        "rezervUrl": "http://10.1.8.162",
+        "mapUrl": "http://82.179.36.248:8081/api/v1/map/{z}/{x}/{y}.png",
+        "debug": true,
+        "timeout": 30000,
+        "retryAttempts": 3
+      },
+      "auth": {
+        "tokenKey": null,
+        "refreshTokenKey": null,
+        "rememberMeDays": 30,
+        "sessionTimeout": 3600
+      }
+    }
